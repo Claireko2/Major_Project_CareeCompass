@@ -1,0 +1,37 @@
+ABOUT OUR COMPANY
+Our business provides ship management and fleet management services.
+Our corporate philosophy emphasizes internal pay equity.
+JOB SUMMARY
+Seeking expertise in data engineering and cybersecurity.
+RESPONSIBILITIES
+Investigate security incidents using Splunk and Microsoft Sentinel.
+Develop dashboards in Power BI and perform A/B testing.
+Build ETL pipelines using PySpark and Snowflake.
+Develop classification models with scikit-learn and random forests.
+Perform food costing, menu development and HACCP checks.
+Prepare financial modeling and variance analysis reports.
+Manage employee relations and onboarding.
+Perform electrical troubleshooting and preventive maintenance.
+Develop enterprise-scale Machine Learning Platforms using PyTorch.
+Analyze digital campaigns using SEO and Google Analytics.
+Conduct finite element analysis and create designs in AutoCAD.
+Develop REST APIs and CI/CD pipelines.
+REQUIRED QUALIFICATIONS
+Python, SQL, PostgreSQL, pandas
+C++, C#, .NET, Node.js
+TCP/IP, SIEM
+Experience in ship management is required.
+PREFERRED QUALIFICATIONS
+TensorFlow, Semi-Supervised Learning
+Apache Airflow, AWS
+EDUCATION
+Degree in Computer Science
+COMPENSATION
+Competitive salary based on internal pay equity.
+BENEFITS
+Health insurance, dental coverage and retirement savings.
+EMPLOYMENT EQUITY
+We support employment equity, diversity and inclusion.
+APPLICATION INSTRUCTIONS
+Apply online at https://example.com/python-sql-careers
+Contact recruitment@example.com

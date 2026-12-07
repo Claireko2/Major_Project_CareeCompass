@@ -1,0 +1,12 @@
+streamlit
+openpyxl
+python-docx
+pypdf
+requests
+flashtext
+spacy
+numpy
+psycopg[binary]>=3.2,<4
+python-dotenv>=1,<2
+python-docx
+pandas>=2.2,<3

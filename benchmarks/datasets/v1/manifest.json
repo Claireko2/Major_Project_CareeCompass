@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "description": "Synthetic cross-occupation composite development fixtures, not original resume transcriptions or held-out evaluation.",
+  "documents": [
+    {
+      "id": "universal_resume",
+      "kind": "resume",
+      "text": "universal_resume.txt",
+      "annotations": "universal_resume.annotations.json"
+    },
+    {
+      "id": "universal_jobposting",
+      "kind": "job",
+      "text": "universal_jobposting.txt",
+      "annotations": "universal_jobposting.annotations.json"
+    }
+  ]
+}

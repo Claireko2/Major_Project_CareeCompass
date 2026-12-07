@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Model caches
+hf_cache/
+.cache/
+
+# Frontend
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
+
+# Database backups
+*.dump
+*.backup
+
+# Credentials
+*.pem
+*.key
+*.pfx

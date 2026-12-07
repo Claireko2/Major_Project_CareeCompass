@@ -1,0 +1,553 @@
+{
+  "document_id": "universal_jobposting",
+  "status": "draft — manually authored starter targets; verify taxonomy IDs and coverage",
+  "text_sha256": "5e42f42c5f3cdf2b77d211d92693a71b2a6053efc72a1049e341ec6466dd28a9",
+  "lines": [
+    {
+      "line": 1,
+      "text": "ABOUT OUR COMPANY",
+      "section": "COMPANY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 2,
+      "text": "Our business provides ship management and fleet management services.",
+      "section": "COMPANY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 3,
+      "text": "Our corporate philosophy emphasizes internal pay equity.",
+      "section": "COMPANY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 4,
+      "text": "JOB SUMMARY",
+      "section": "SUMMARY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 5,
+      "text": "Seeking expertise in data engineering and cybersecurity.",
+      "section": "SUMMARY",
+      "occupation": "Mixed",
+      "expected": [
+        {
+          "name": "Data Engineering"
+        },
+        {
+          "name": "Cybersecurity"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 6,
+      "text": "RESPONSIBILITIES",
+      "section": "RESPONSIBILITIES",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 7,
+      "text": "Investigate security incidents using Splunk and Microsoft Sentinel.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Cybersecurity Analyst",
+      "expected": [
+        {
+          "name": "Splunk"
+        },
+        {
+          "name": "Microsoft Sentinel"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 8,
+      "text": "Develop dashboards in Power BI and perform A/B testing.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Data Analyst",
+      "expected": [
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "A/B Testing"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 9,
+      "text": "Build ETL pipelines using PySpark and Snowflake.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Data Engineer",
+      "expected": [
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "PySpark"
+        },
+        {
+          "name": "Snowflake"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 10,
+      "text": "Develop classification models with scikit-learn and random forests.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Data Scientist",
+      "expected": [
+        {
+          "name": "Classification"
+        },
+        {
+          "name": "scikit-learn"
+        },
+        {
+          "name": "Random Forests",
+          "accepted_names": [
+            "Random Forest"
+          ]
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 11,
+      "text": "Perform food costing, menu development and HACCP checks.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Executive Chef",
+      "expected": [
+        {
+          "name": "Food Costing"
+        },
+        {
+          "name": "Menu Development"
+        },
+        {
+          "name": "HACCP"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 12,
+      "text": "Prepare financial modeling and variance analysis reports.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Financial Analyst",
+      "expected": [
+        {
+          "name": "Financial Modeling"
+        },
+        {
+          "name": "Variance Analysis"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 13,
+      "text": "Manage employee relations and onboarding.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "HR Specialist",
+      "expected": [
+        {
+          "name": "Employee Relations"
+        },
+        {
+          "name": "Onboarding"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 14,
+      "text": "Perform electrical troubleshooting and preventive maintenance.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Industrial Electrician",
+      "expected": [
+        {
+          "name": "Electrical Troubleshooting"
+        },
+        {
+          "name": "Preventive Maintenance"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 15,
+      "text": "Develop enterprise-scale Machine Learning Platforms using PyTorch.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Machine Learning Engineer",
+      "expected": [
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "PyTorch"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": [
+        "Scale (Map)",
+        "Learning Platforms"
+      ]
+    },
+    {
+      "line": 16,
+      "text": "Analyze digital campaigns using SEO and Google Analytics.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Marketing Specialist",
+      "expected": [
+        {
+          "name": "Search Engine Optimization",
+          "accepted_names": [
+            "SEO"
+          ]
+        },
+        {
+          "name": "Google Analytics"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 17,
+      "text": "Conduct finite element analysis and create designs in AutoCAD.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Mechanical Engineer",
+      "expected": [
+        {
+          "name": "Finite Element Analysis"
+        },
+        {
+          "name": "AutoCAD"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 18,
+      "text": "Develop REST APIs and CI/CD pipelines.",
+      "section": "RESPONSIBILITIES",
+      "occupation": "Software Engineer",
+      "expected": [
+        {
+          "name": "REST API",
+          "accepted_names": [
+            "REST APIs"
+          ]
+        },
+        {
+          "name": "CI/CD"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 19,
+      "text": "REQUIRED QUALIFICATIONS",
+      "section": "REQUIRED",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 20,
+      "text": "Python, SQL, PostgreSQL, pandas",
+      "section": "REQUIRED",
+      "occupation": "Data Analyst",
+      "expected": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Pandas (Python Package)",
+          "accepted_names": [
+            "pandas"
+          ]
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 21,
+      "text": "C++, C#, .NET, Node.js",
+      "section": "REQUIRED",
+      "occupation": "Software Engineer",
+      "expected": [
+        {
+          "name": "C++"
+        },
+        {
+          "name": "C#"
+        },
+        {
+          "name": ".NET"
+        },
+        {
+          "name": "Node.js"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 22,
+      "text": "TCP/IP, SIEM",
+      "section": "REQUIRED",
+      "occupation": "Cybersecurity Analyst",
+      "expected": [
+        {
+          "name": "TCP/IP"
+        },
+        {
+          "name": "SIEM"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 23,
+      "text": "Experience in ship management is required.",
+      "section": "REQUIRED",
+      "occupation": "Maritime control",
+      "expected": [
+        {
+          "name": "Ship Management"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 24,
+      "text": "PREFERRED QUALIFICATIONS",
+      "section": "PREFERRED",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 25,
+      "text": "TensorFlow, Semi-Supervised Learning",
+      "section": "PREFERRED",
+      "occupation": "Machine Learning Engineer",
+      "expected": [
+        {
+          "name": "TensorFlow"
+        },
+        {
+          "name": "Semi-Supervised Learning"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 26,
+      "text": "Apache Airflow, AWS",
+      "section": "PREFERRED",
+      "occupation": "Data Engineer",
+      "expected": [
+        {
+          "name": "Apache Airflow",
+          "accepted_names": [
+            "Airflow"
+          ]
+        },
+        {
+          "name": "Amazon Web Services",
+          "accepted_names": [
+            "AWS"
+          ]
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 27,
+      "text": "EDUCATION",
+      "section": "EDUCATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 28,
+      "text": "Degree in Computer Science",
+      "section": "EDUCATION",
+      "occupation": "Software Engineer",
+      "expected": [
+        {
+          "name": "Computer Science"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 29,
+      "text": "COMPENSATION",
+      "section": "COMPENSATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 30,
+      "text": "Competitive salary based on internal pay equity.",
+      "section": "COMPENSATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 31,
+      "text": "BENEFITS",
+      "section": "BENEFITS",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 32,
+      "text": "Health insurance, dental coverage and retirement savings.",
+      "section": "BENEFITS",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 33,
+      "text": "EMPLOYMENT EQUITY",
+      "section": "EQUITY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 34,
+      "text": "We support employment equity, diversity and inclusion.",
+      "section": "EQUITY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 35,
+      "text": "APPLICATION INSTRUCTIONS",
+      "section": "APPLICATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 36,
+      "text": "Apply online at https://example.com/python-sql-careers",
+      "section": "APPLICATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 37,
+      "text": "Contact recruitment@example.com",
+      "section": "APPLICATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    }
+  ]
+}

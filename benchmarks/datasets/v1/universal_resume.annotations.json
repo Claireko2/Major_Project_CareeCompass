@@ -1,0 +1,737 @@
+{
+  "document_id": "universal_resume",
+  "status": "draft — manually authored starter targets; verify taxonomy IDs and coverage",
+  "text_sha256": "57165394b8da953afc3aa95fbee1df8b571c267bca96163e11462d06356abbe1",
+  "lines": [
+    {
+      "line": 1,
+      "text": "CONTACT INFORMATION",
+      "section": "CONTACT",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 2,
+      "text": "Synthetic Benchmark Candidate",
+      "section": "CONTACT",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 3,
+      "text": "benchmark@example.com",
+      "section": "CONTACT",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 4,
+      "text": "604-555-0100",
+      "section": "CONTACT",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 5,
+      "text": "https://www.linkedin.com/in/python-data-engineer",
+      "section": "CONTACT",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 6,
+      "text": "https://example.com/portfolio/react-typescript",
+      "section": "CONTACT",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 7,
+      "text": "SUMMARY",
+      "section": "SUMMARY",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 8,
+      "text": "Experienced in data visualization and business intelligence.",
+      "section": "SUMMARY",
+      "occupation": "Data Analyst",
+      "expected": [
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "Business Intelligence"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 9,
+      "text": "SKILLS",
+      "section": "SKILLS",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 10,
+      "text": "SIEM, Splunk, TCP/IP, Microsoft Sentinel",
+      "section": "SKILLS",
+      "occupation": "Cybersecurity Analyst",
+      "expected": [
+        {
+          "name": "SIEM"
+        },
+        {
+          "name": "Splunk"
+        },
+        {
+          "name": "TCP/IP"
+        },
+        {
+          "name": "Microsoft Sentinel"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 11,
+      "text": "SQL, Python, pandas, PowerQuery, Power BI, A/B Testing",
+      "section": "SKILLS",
+      "occupation": "Data Analyst",
+      "expected": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Pandas (Python Package)",
+          "accepted_names": [
+            "pandas"
+          ]
+        },
+        {
+          "name": "Power Query"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "A/B Testing"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 12,
+      "text": "PySpark, Apache Spark, Apache Airflow, Snowflake, ETL",
+      "section": "SKILLS",
+      "occupation": "Data Engineer",
+      "expected": [
+        {
+          "name": "PySpark"
+        },
+        {
+          "name": "Apache Spark"
+        },
+        {
+          "name": "Apache Airflow",
+          "accepted_names": [
+            "Airflow"
+          ]
+        },
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "ETL"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 13,
+      "text": "scikit-learn, random forests, feature engineering",
+      "section": "SKILLS",
+      "occupation": "Data Scientist",
+      "expected": [
+        {
+          "name": "scikit-learn"
+        },
+        {
+          "name": "Random Forests",
+          "accepted_names": [
+            "Random Forest"
+          ]
+        },
+        {
+          "name": "Feature Engineering"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 14,
+      "text": "HACCP, food costing, menu development",
+      "section": "SKILLS",
+      "occupation": "Executive Chef",
+      "expected": [
+        {
+          "name": "HACCP"
+        },
+        {
+          "name": "Food Costing"
+        },
+        {
+          "name": "Menu Development"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 15,
+      "text": "financial modeling, forecasting, variance analysis",
+      "section": "SKILLS",
+      "occupation": "Financial Analyst",
+      "expected": [
+        {
+          "name": "Financial Modeling"
+        },
+        {
+          "name": "Forecasting"
+        },
+        {
+          "name": "Variance Analysis"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 16,
+      "text": "Recruitment, employee relations, onboarding",
+      "section": "SKILLS",
+      "occupation": "HR Specialist",
+      "expected": [
+        {
+          "name": "Recruitment"
+        },
+        {
+          "name": "Employee Relations"
+        },
+        {
+          "name": "Onboarding"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 17,
+      "text": "PLC, preventive maintenance, electrical troubleshooting",
+      "section": "SKILLS",
+      "occupation": "Industrial Electrician",
+      "expected": [
+        {
+          "name": "Programmable Logic Controllers",
+          "accepted_names": [
+            "PLC"
+          ]
+        },
+        {
+          "name": "Preventive Maintenance"
+        },
+        {
+          "name": "Electrical Troubleshooting"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 18,
+      "text": "PyTorch, TensorFlow, MLOps, model deployment",
+      "section": "SKILLS",
+      "occupation": "Machine Learning Engineer",
+      "expected": [
+        {
+          "name": "PyTorch"
+        },
+        {
+          "name": "TensorFlow"
+        },
+        {
+          "name": "MLOps"
+        },
+        {
+          "name": "Model Deployment"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 19,
+      "text": "SEO, Google Analytics, campaign management",
+      "section": "SKILLS",
+      "occupation": "Marketing Specialist",
+      "expected": [
+        {
+          "name": "Search Engine Optimization",
+          "accepted_names": [
+            "SEO"
+          ]
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "Campaign Management"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 20,
+      "text": "AutoCAD, SolidWorks, finite element analysis",
+      "section": "SKILLS",
+      "occupation": "Mechanical Engineer",
+      "expected": [
+        {
+          "name": "AutoCAD"
+        },
+        {
+          "name": "SolidWorks"
+        },
+        {
+          "name": "Finite Element Analysis"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 21,
+      "text": "C++, C#, .NET, Node.js, CI/CD",
+      "section": "SKILLS",
+      "occupation": "Software Engineer",
+      "expected": [
+        {
+          "name": "C++"
+        },
+        {
+          "name": "C#"
+        },
+        {
+          "name": ".NET"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "CI/CD"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 22,
+      "text": "WORK EXPERIENCE",
+      "section": "EXPERIENCE",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 23,
+      "text": "Investigated phishing incidents with Splunk and performed incident response.",
+      "section": "EXPERIENCE",
+      "occupation": "Cybersecurity Analyst",
+      "expected": [
+        {
+          "name": "Splunk"
+        },
+        {
+          "name": "Incident Response"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 24,
+      "text": "Automated data cleansing using Python and PostgreSQL.",
+      "section": "EXPERIENCE",
+      "occupation": "Data Analyst",
+      "expected": [
+        {
+          "name": "Data Cleansing"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "PostgreSQL"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 25,
+      "text": "Built ETL pipelines using Apache Spark.",
+      "section": "EXPERIENCE",
+      "occupation": "Data Engineer",
+      "expected": [
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Apache Spark"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 26,
+      "text": "Evaluated classification models with scikit-learn.",
+      "section": "EXPERIENCE",
+      "occupation": "Data Scientist",
+      "expected": [
+        {
+          "name": "scikit-learn"
+        },
+        {
+          "name": "Classification"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 27,
+      "text": "Implemented HACCP procedures and monitored food safety.",
+      "section": "EXPERIENCE",
+      "occupation": "Executive Chef",
+      "expected": [
+        {
+          "name": "HACCP"
+        },
+        {
+          "name": "Food Safety"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 28,
+      "text": "Performed budgeting and variance analysis using Microsoft Excel.",
+      "section": "EXPERIENCE",
+      "occupation": "Financial Analyst",
+      "expected": [
+        {
+          "name": "Budgeting"
+        },
+        {
+          "name": "Variance Analysis"
+        },
+        {
+          "name": "Microsoft Excel"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 29,
+      "text": "Supported recruitment and employee onboarding.",
+      "section": "EXPERIENCE",
+      "occupation": "HR Specialist",
+      "expected": [
+        {
+          "name": "Recruitment"
+        },
+        {
+          "name": "Onboarding"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 30,
+      "text": "Performed preventive maintenance on industrial electrical equipment.",
+      "section": "EXPERIENCE",
+      "occupation": "Industrial Electrician",
+      "expected": [
+        {
+          "name": "Preventive Maintenance"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 31,
+      "text": "Deployed PyTorch models using Docker.",
+      "section": "EXPERIENCE",
+      "occupation": "Machine Learning Engineer",
+      "expected": [
+        {
+          "name": "PyTorch"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 32,
+      "text": "Measured campaign performance using Google Analytics.",
+      "section": "EXPERIENCE",
+      "occupation": "Marketing Specialist",
+      "expected": [
+        {
+          "name": "Google Analytics"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 33,
+      "text": "Conducted finite element analysis with SolidWorks.",
+      "section": "EXPERIENCE",
+      "occupation": "Mechanical Engineer",
+      "expected": [
+        {
+          "name": "Finite Element Analysis"
+        },
+        {
+          "name": "SolidWorks"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 34,
+      "text": "Built REST APIs and maintained enterprise-scale applications.",
+      "section": "EXPERIENCE",
+      "occupation": "Software Engineer",
+      "expected": [
+        {
+          "name": "REST API",
+          "accepted_names": [
+            "REST APIs"
+          ]
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": [
+        "Scale (Map)"
+      ]
+    },
+    {
+      "line": 35,
+      "text": "PROJECTS",
+      "section": "PROJECTS",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 36,
+      "text": "Applied machine learning and semi-supervised learning to classification.",
+      "section": "PROJECTS",
+      "occupation": "Machine Learning Engineer",
+      "expected": [
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Semi-Supervised Learning"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 37,
+      "text": "EDUCATION",
+      "section": "EDUCATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 38,
+      "text": "Bachelor of Science in Computer Science",
+      "section": "EDUCATION",
+      "occupation": "Software Engineer",
+      "expected": [
+        {
+          "name": "Computer Science"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 39,
+      "text": "CERTIFICATIONS",
+      "section": "CERTIFICATIONS",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 40,
+      "text": "AWS Certified Solutions Architect",
+      "section": "CERTIFICATIONS",
+      "occupation": "Data Engineer",
+      "expected": [
+        {
+          "name": "AWS Certified Solutions Architect"
+        }
+      ],
+      "exclude_all": false,
+      "exhaustive": false,
+      "forbidden_names": []
+    },
+    {
+      "line": 41,
+      "text": "HOBBIES",
+      "section": "HOBBIES",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 42,
+      "text": "Gardening, photography and mountain biking.",
+      "section": "HOBBIES",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 43,
+      "text": "REFERENCES",
+      "section": "REFERENCES",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 44,
+      "text": "References available upon request.",
+      "section": "REFERENCES",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 45,
+      "text": "DECLARATION",
+      "section": "DECLARATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    },
+    {
+      "line": 46,
+      "text": "I confirm that the information provided is accurate.",
+      "section": "DECLARATION",
+      "occupation": "",
+      "expected": [],
+      "exclude_all": true,
+      "exhaustive": true,
+      "forbidden_names": []
+    }
+  ]
+}

@@ -1,8 +1,8 @@
-# Career Compass V2
+# Career Compass 
 
 **A skill-based career exploration, job matching, and candidate matching platform.**
 
-Career Compass V2 is an academic major project designed to help job seekers understand how their existing skills align with job requirements, identify skill gaps, and make informed career development decisions. It also provides a prototype candidate-matching workflow for recruiters.
+Career Compass is an academic major project designed to help job seekers understand how their existing skills align with job requirements, identify skill gaps, and make informed career development decisions. It also provides a prototype candidate-matching workflow for recruiters.
 
 The application combines structured skill libraries, natural language processing (NLP), a modular skill extraction engine, and a relational database to provide explainable, reproducible matching results rather than relying exclusively on job titles or opaque similarity scores.
 

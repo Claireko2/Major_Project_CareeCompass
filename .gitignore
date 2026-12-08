@@ -1,0 +1,112 @@
+
+# ==================================================
+# Secrets and local configuration
+# ==================================================
+.env
+.env.*
+!.env.example
+!.env.template
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+service-account*.json
+secrets.json
+/cloudflared/
+
+# ==================================================
+# Python virtual environments and cache
+# ==================================================
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# ==================================================
+# ML / NLP models and matcher cache
+# ==================================================
+hf_cache/
+.cache/
+model_cache/
+matcher_cache/
+
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+*.onnx
+*.npy
+*.npz
+
+# ==================================================
+# PostgreSQL backups and local databases
+# ==================================================
+backups/
+backup_contents.txt
+
+*.backup
+*.dump
+*.bak
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# ==================================================
+# Private datasets and resumes
+# ==================================================
+/data/private/
+/data/raw/
+/data/uploads/
+/data/exports/
+/uploads/
+/private_resumes/
+
+# ==================================================
+# Generated experimental and evaluation results
+# ==================================================
+/outputs/
+/results/
+/exports/
+/benchmark_results.json
+/n3_results.json
+/AI_Localization_Skill_Diagnostics*.xlsx
+/benchmarks/results/
+/benchmarks/outputs/
+
+*.log
+*.tmp
+~$*
+
+# ==================================================
+# IDE and operating system files
+# ==================================================
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================================================
+# Optional Node.js / React / Next.js frontend
+# ==================================================
+node_modules/
+.next/
+.nuxt/
+/dist/
+/build/
+.vercel/

@@ -264,12 +264,4 @@ The exact file and folder names may evolve as development continues.
 - [Streamlit](https://streamlit.io/), [FastAPI](https://fastapi.tiangolo.com/), and [PostgreSQL](https://www.postgresql.org/)
 - [JSearch](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch) — job search data integration
 
-## Author
 
-**Claire Ke** — Bachelor of Applied Computer Science, BCIT
-
-Academic major project focused on applied NLP, skill extraction, database design, explainable matching, and career analytics.
-
-## License
-
-No project license is specified in this README. Third-party libraries, datasets, and external API data remain subject to their respective terms and licenses.

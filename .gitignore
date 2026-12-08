@@ -110,3 +110,20 @@ node_modules/
 /dist/
 /build/
 .vercel/
+
+# ==================================================
+# Career Compass - Private User Data
+# ==================================================
+/data/private_uploads/
+private_uploads/
+private_resumes/
+uploaded_resumes/
+uploads/
+
+# ==================================================
+# Python Generated Files
+# ==================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd

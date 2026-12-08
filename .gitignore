@@ -127,3 +127,66 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# ==================================================
+# Career Compass V2 - Private Application Data
+# ==================================================
+/data/private_uploads/
+/data/private/
+/data/raw/
+/data/uploads/
+/data/exports/
+/private_resumes/
+/uploaded_resumes/
+/uploads/
+
+# ==================================================
+# Career Compass V2 - Evaluation Outputs
+# ==================================================
+/evaluation/results/
+/evaluation/outputs/
+/evaluation/exports/
+/evaluation/logs/
+
+# ==================================================
+# Database Backup Verification
+# ==================================================
+/tests/backup_verification.csv
+/backup_contents.txt
+/backups/
+
+# ==================================================
+# Benchmark Generated Outputs
+# ==================================================
+/benchmarks/results/
+/benchmarks/outputs/
+/benchmarks/exports/
+/benchmark_results.json
+/n3_results.json
+
+# ==================================================
+# Local Configuration
+# ==================================================
+/config/local.py
+/config/settings_local.py
+/config/local.json
+/config/secrets.json
+.streamlit/secrets.toml
+
+# ==================================================
+# Notebook Temporary Files
+# ==================================================
+.ipynb_checkpoints/
+
+# ==================================================
+# Local Security Audit Outputs
+# ==================================================
+/security_audit/
+/secret_scan_results.json
+/gitleaks-report.json
+
+# ==================================================
+# Optional: Archived Development Code
+# Uncomment only if you do not want to publish it
+# ==================================================
+# /extraction_Archive/
